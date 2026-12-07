@@ -7,7 +7,7 @@ An [Agent Skill](https://agentskills.io/) that guides AI coding agents to write 
 Install from a GitHub repository with the Skills CLI:
 
 ```bash
-npx skills add DouglasNeuroinformatics/diataxis-skill
+npx skills add DouglasNeuroInformatics/diataxis-skill
 ```
 
 Or install from a local clone:
